@@ -1,0 +1,21 @@
+# This repo contains source only. Never commit client profiles or keys.
+__pycache__/
+*.py[cod]
+*.yaml
+*.yml
+*.json
+*.env
+.env*
+*.pem
+*.key
+*.plist
+*.conf
+*.log
+*.zip
+*.app/
+*.backup
+*.mobileconfig
+.DS_Store
+dist/
+build/
+private/
